@@ -1,5 +1,3 @@
-# ```IIterator<T>```
-
 ```IIterator<T>``` represents an iterable object. IQuerys are wrappers to IIterators, and the chainable api calls will return a new IQuery with a new IIterator inside it.
 
 | Method | Description |
