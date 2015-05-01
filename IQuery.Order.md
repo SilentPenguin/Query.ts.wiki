@@ -1,4 +1,4 @@
-The Order subset provides several base methods for ordering the items in a set. For this operation, the entire set **must** be iterated before a result can be returned.
+The ```order``` subset provides several base methods for ordering the items in a set. For this operation, the entire set **must** be iterated before a result can be returned.
 
 ### Order
 
