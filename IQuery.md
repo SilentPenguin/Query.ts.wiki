@@ -1,4 +1,5 @@
-####```IQuery<T>```
+#```IQuery<T>```
+
 ```IQuery<T>``` is the lifeblood of the library, and is returned by most method chains, allowing you to query while you query. Each ```IQuery<T>``` hides behind it a chain of iterators, with the evaluation of each iterator is only resolved when necessary.
 
 | Method | Description |
