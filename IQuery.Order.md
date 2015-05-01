@@ -10,7 +10,8 @@ Orders the query set using the value of the items. This is like calling ```order
 
 ```typescript
 var items: number[] = [2, 1, 4, 3, 6, 5];
-Query.from(items).order(); //[1, 2, 3, 4, 5, 6]
+Query.from(items).order();
+//[1, 2, 3, 4, 5, 6]
 ```
 
 ### Order By
@@ -23,7 +24,8 @@ Orders a query set based on the key provided.
 
 ```typescript
 var items: number[] = [2, 1, 4, 3, 6, 5];
-Query.from(items).order.by(item => item * -1); \\[6, 5, 4, 3, 2, 1]
+Query.from(items).order.by(item => item * -1);
+//[6, 5, 4, 3, 2, 1]
 ```
 
 ### Then By
@@ -36,5 +38,7 @@ Further orders an ordered set based on an additional key if the previous keys ar
 
 ```typescript
 var items: number[] = [2, 1, 4, 3, 6, 5];
-Query.from(items).order.by(item => item % 2).then.by(item => item); \\[2, 4, 6, 1, 3, 5]
+Query.from(items).order.by(item => item % 2)
+                 .then.by(item => item);
+//[2, 4, 6, 1, 3, 5]
 ```
