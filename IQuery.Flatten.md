@@ -1,3 +1,5 @@
+### Flatten
+
 ```typescript
 flatten<TOut>(func?: IConverter<T, TOut[]>): IQuery<TOut>
 flatten<TOut>(func?: IConverter<T, IQuery<TOut>): IQuery<TOut>
