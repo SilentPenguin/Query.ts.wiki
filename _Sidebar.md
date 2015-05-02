@@ -1,4 +1,4 @@
-# [IQuery] (./IQuery)
+### [IQuery] (./IQuery)
 - all
 - any
 - [as] (./IQuery.As)
