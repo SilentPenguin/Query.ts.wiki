@@ -1,4 +1,4 @@
-The ```skip``` subset includes several methods for ignoring items in a set.
+The ```skip``` subset includes several methods for ignoring items in a set. These methods acts as the counterpart of ```take```.
 
 ### Skip
 
