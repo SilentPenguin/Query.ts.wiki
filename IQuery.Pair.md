@@ -10,7 +10,7 @@ pair.with<TWith>(array: IQuery<TWith>>): IQuery<IPairing<T, TWith>>
 Pairs each item with every other item in the set retaining the order of the source set, and the inner set for each item in the main source.
 
 ```typescript
-var items: number[] = [2, 1]
+var items: number[] = [2, 1];
 var others: numbers[] = [1, 3];
 Query.from(items).pair.with(others);
 
@@ -34,7 +34,7 @@ pair.with<TWith>(array: IQuery<TWith>>).if(func: IFilter<IPairing<T, TWith>>): I
 Performs the same action as pairing, however the pair is tested using the filter before being included in the set.
 
 ```typescript
-var items: number[] = [2, 1]
+var items: number[] = [2, 1];
 var others: numbers[] = [1, 3];
 Query.from(items).pair.with(others).if(pair => pair.source != pair.target);
 
