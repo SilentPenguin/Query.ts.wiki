@@ -3,14 +3,15 @@ The ```maximum``` subset selects the lowest matching values.
 ### Maximum
 
 ```typescript
-maximum(): T
+maximum(): IQuery<T>
 ```
 
-Returns the matching maximum of Ts, using direct comparison. This is the same as calling ```maximum.by(item => item).first()```.
+Returns the matching maximum of Ts, using direct comparison. This is the same as calling ```maximum.by(item => item)```.
 
 ```typescript
-var items: any[] = [2, 1, 4, 3, 6, 5];
-Query.from(items).maximum(); //6
+var items: any[] = [2, 1, 4, 3, 4, 4];
+Query.from(items).maximum(); //[4, 4, 4]
+Query.from(items).maximum().count(); //3
 ```
 
 ### Maximum By
