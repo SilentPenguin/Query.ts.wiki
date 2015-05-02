@@ -10,12 +10,12 @@ Returns the matching minimum of Ts, using direct comparison. This is the same as
 
 ```typescript
 var arrays: any[] = [2, 1, 4, 3, 6, 5];
-Query.from(arrays).minimum(); //6
+Query.from(arrays).minimum(); //1
 ```
 
 ### Minimum By
 
-```
+```typescript
 minimum.by(func: IConverter<T, Key>): IQuery<T>
 ```
 
