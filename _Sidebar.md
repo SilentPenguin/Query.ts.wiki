@@ -1,0 +1,21 @@
+# [IQuery] (./IQuery)
+- all
+- any
+- [as] (./IQuery.As)
+- [count] (./IQuery.Count)
+- [first] (./IQuery.First)
+- [flatten] (./IQuery.Flatten)
+- [group] (./IQuery.Group)
+- [last] (./IQuery.Last)
+- [maximum] (./IQuery.Maximum)
+- [minimum] (./IQuery.Minimum)
+- [mix] (./IQuery.Mix)
+- only
+- [order] (./IQuery.Order)
+- [pair] (./IQuery.Pair)
+- [reverse] (./IQuery.Reverse)
+- [single] (./IQuery.Single)
+- [skip] (./IQuery.Skip)
+- [take] (./IQuery.Take)
+- [unique] (./IQuery.Unique)
+- [zip] (./IQuery.Zip)
