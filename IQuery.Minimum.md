@@ -1,4 +1,4 @@
-The ```minimum``` subset selects the minimum matching values.
+The ```minimum``` subset selects the lowest matching values.
 
 ### Minimum
 
