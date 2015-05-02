@@ -1,4 +1,4 @@
-The ```take``` subset includes several methods for including only specific items in a set. These methods acts as the counterpart of ```skip```
+The ```take``` subset includes several methods for including only specific items in a set. These methods acts as the counterpart of ```skip```.
 
 ### Take
 
