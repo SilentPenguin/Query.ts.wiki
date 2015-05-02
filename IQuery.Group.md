@@ -1,3 +1,5 @@
+### Group By
+
 ```typescript
 group.by<TKey>(func: IConverter<T, TKey>): IQuery<IGrouping<TKey, T>
 ```
