@@ -9,8 +9,8 @@ maximum(): T
 Returns the matching maximum of Ts, using direct comparison. This is the same as calling ```maximum.by(item => item).first()```.
 
 ```typescript
-var arrays: any[] = [2, 1, 4, 3, 6, 5];
-Query.from(arrays).maximum(); //6
+var items: any[] = [2, 1, 4, 3, 6, 5];
+Query.from(items).maximum(); //6
 ```
 
 ### Maximum By
@@ -23,6 +23,6 @@ Returns all ```T```s that have the maximum value based on the value provided by 
 
 
 ```typescript
-var arrays: any[] = [2, 1, 4, 3, 6, 5];
-Query.from(arrays).maximum(item => item % 2); //[1, 3, 5]
+var items: any[] = [2, 1, 4, 3, 6, 5];
+Query.from(items).maximum(item => item % 2); //[1, 3, 5]
 ```
