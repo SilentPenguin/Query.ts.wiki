@@ -1,4 +1,8 @@
-```last<TKey>(): T```
+### Last
+
+```typescript
+last<TKey>(): T
+```
 
 Returns the last item in a query set.
 
