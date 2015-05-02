@@ -1,3 +1,5 @@
+###Count
+
 ```count(): number```
 
 Returns the number of items matched in the query set.
