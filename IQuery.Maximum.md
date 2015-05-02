@@ -15,7 +15,7 @@ Query.from(arrays).maximum(); //6
 
 ### Maximum By
 
-```
+```typescript
 maximum.by(func: IConverter<T, Key>): IQuery<T>
 ```
 
