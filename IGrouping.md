@@ -12,7 +12,11 @@ IGrouping is an interface returned by ```group.by``` that allows sets of results
 ```typescript
 var items: number[] = [
     {foo: 1, bar: 2},
-    {foo: 1, bar: 6}
+    {foo: 1, bar: 6},
+    {foo: 2, bar: 5}
 ];
-Query.from(items).group.by(item => item.foo).take.if(item.key == 1);
+Query.from(items).group.by(item => item.foo)
+                 .take.if(group.key == 1)
+                 .as(group => group.values)
+                 .as.array(); //[2, 6]
 ```
