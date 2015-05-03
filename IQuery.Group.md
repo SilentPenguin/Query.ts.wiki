@@ -4,7 +4,7 @@
 group.by<TKey>(func: IConverter<T, TKey>): IQuery<IGrouping<TKey, T>
 ```
 
-Groups items of an IQuery into an IGrouping, where the key for that group is selected using the converter.
+Groups items of an IQuery into an [IGrouping](./IGrouping), where the key for that group is selected using the converter.
 
 ```typescript
 var items: any[] = [2, 1, 4, 3, 6, 5];
