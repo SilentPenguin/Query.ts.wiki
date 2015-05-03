@@ -24,3 +24,5 @@
 - [zip] (./IQuery.Zip)
 
 ### [IGrouping] (./IGrouping)
+### [IPairing] (./IPairing)
+### [IZipping] (./IPairing)
