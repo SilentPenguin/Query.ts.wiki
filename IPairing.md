@@ -1,8 +1,3 @@
-```typescript
-IPairing<T, TWith>
-IZipping<T, TWith>
-```
-
 ```IPairing<T, TWith>``` and ```IZipping<T, TWith> are interfaces returned by ```pair.with``` and ```zip.with``` that allow the items of two arrays to be combined together into one array.
 
 ### Properties
