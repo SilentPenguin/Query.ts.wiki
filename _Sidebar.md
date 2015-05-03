@@ -1,6 +1,9 @@
 ### [From] (./From)
+
 ### [IIterator] (./IIterator)
+
 ### [IQuery] (./IQuery)
+
 - [as] (./IQuery.As)
 - [count] (./IQuery.Count)
 - [first] (./IQuery.First)
@@ -19,3 +22,5 @@
 - [take] (./IQuery.Take)
 - [unique] (./IQuery.Unique)
 - [zip] (./IQuery.Zip)
+
+### [IGrouping] (./IGrouping)
