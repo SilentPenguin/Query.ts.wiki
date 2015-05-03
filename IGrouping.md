@@ -1,6 +1,6 @@
-```IGrouping<TKey, TValue>```
+```IGrouping<TKey, TValue>``` is an interface returned by ```group.by``` that allows sets of results to be associated with selected keys.
 
-IGrouping is an interface returned by ```group.by``` that allows sets of results to be associated with selected keys.
+### Properties
 
 | Property                      | Description                                                 |
 |-------------------------------|-------------------------------------------------------------|
