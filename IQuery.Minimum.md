@@ -1,5 +1,7 @@
 The ```minimum``` subset selects the lowest matching values.
 
+Note that ```minimum``` returns an ```IQuery<T>```, not a ```T``` as some might expect. This allows you to continue querying about the ```minimum``` results, since there may be more than one.
+
 ### Minimum
 
 ```typescript
