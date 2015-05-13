@@ -11,7 +11,7 @@ Pairs each item with every other item in the set retaining the order of the sour
 
 ```typescript
 var items: number[] = [2, 1];
-var others: numbers[] = [1, 3];
+var others: number[] = [1, 3];
 Query.from(items).pair.with(others);
 
 /*
@@ -35,7 +35,7 @@ Performs the same action as pairing, however the pair is tested using the filter
 
 ```typescript
 var items: number[] = [2, 1];
-var others: numbers[] = [1, 3];
+var others: number[] = [1, 3];
 Query.from(items).pair.with(others).if(pair => pair.source != pair.target);
 
 /*
