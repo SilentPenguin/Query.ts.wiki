@@ -27,5 +27,5 @@ Returns all ```T```s that have the minimum value based on the value provided by 
 
 ```typescript
 var items: any[] = [2, 1, 4, 3, 6, 5];
-Query.from(items).minimum(item => item % 2); //[2, 4, 6]
+Query.from(items).minimum.by(item => item % 2); //[2, 4, 6]
 ```
