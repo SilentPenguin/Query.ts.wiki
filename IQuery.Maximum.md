@@ -27,5 +27,5 @@ Returns all ```T```s that have the maximum value based on the value provided by 
 
 ```typescript
 var items: any[] = [2, 1, 4, 3, 6, 5];
-Query.from(items).maximum(item => item % 2); //[1, 3, 5]
+Query.from(items).maximum.by(item => item % 2); //[1, 3, 5]
 ```
