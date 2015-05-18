@@ -11,14 +11,14 @@ Then you can easily import it into your typescript code as required, and referen
 Query.ts is primarily accessed using the [```from```](./From) function, exported in the Query namespace. This function will accept an array, and then return an [```IQuery```](./IQuery) as a result.
 
 ```typescript
-var items: number[] : [1, 2, 3, 4, 5, 6];
+var items: number[] = [1, 2, 3, 4, 5, 6];
 var query: IQuery<number> = Query.from(items);
 ```
 
 The ```IQuery``` interface then reveals all the methods that can be called. Once you have that object, you can then begin querying.
 
 ```typescript
-var items: number[] : [1, 2, 3, 4, 5, 6];
+var items: number[] = [1, 2, 3, 4, 5, 6];
 var result: number[] = Query.from(items)
                             .skip.if(item => item < 4)
                             .reverse()
