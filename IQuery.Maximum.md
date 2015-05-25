@@ -19,7 +19,7 @@ Query.from(items).maximum().count(); //3
 ### Maximum By
 
 ```typescript
-maximum.by(func: IConverter<T, Key>): IQuery<T>
+maximum.by(func: IConverter<T, TKey>): IQuery<T>
 ```
 
 Returns all ```T```s that have the maximum value based on the value provided by the converter.
